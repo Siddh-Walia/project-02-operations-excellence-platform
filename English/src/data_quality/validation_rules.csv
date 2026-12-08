@@ -1,0 +1,8 @@
+rule_id,rule_name,scope,condition,severity,action,status
+DQ001,MISSING_CORPORATE_IDENTIFIER,All seven datasets,Corporate identifier is null or blank,WARNING,Flag record for review,ACTIVE
+DQ002,EXACT_DUPLICATE_ROW,All seven datasets,Entire row is identical to another row,WARNING,Flag duplicate group; do not delete records,ACTIVE
+DQ003,INVALID_DATE,Configured date columns,Non-empty date cannot be parsed,WARNING,Flag record for review,ACTIVE
+DQ004,MISSING_EXPECTED_COLUMN,All seven datasets,An expected source column is absent,CRITICAL,Stop row-level validation for affected dataset,ACTIVE
+DQ005,MISSING_OLD_NAME,company_events.csv,old_name is null or blank,PENDING INVESTIGATION,Check whether field is conditional on event type,NOT ACTIVE
+DQ006,MISSING_METHOD_DETAIL,programme_contracts.csv,method_detail is null or blank,PENDING INVESTIGATION,Check whether field is applicable to the contract method,NOT ACTIVE
+DQ007,MISSING_SOURCE_FILE,All seven datasets,An expected CSV file is absent,CRITICAL,Flag missing source file,ACTIVE
