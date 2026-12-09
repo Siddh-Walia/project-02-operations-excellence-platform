@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local procurement database files
+English/database/*.db
+English/database/*.db-journal
+English/database/*.tmp.db
+
+# Local source and processed procurement data
+English/data/raw/*.csv
+English/data/processed/*.csv
